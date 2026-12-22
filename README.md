@@ -8,7 +8,7 @@ I'm passionate about cybersecurity (Blue Team / SOC), infrastructure, data analy
 
 ### Network Security
 
-- [suricata-ids-ips-lab](https://github.com/Nait-Nait/suricata-ids-ips-lab): IDS/IPS lab with custom rules and alert analysis. Suricata, Linux.
+- [suricata-wazuh](https://github.com/Nait-Nait/suricata-wazuh): personal network monitoring project with Suricata (IDS/IPS) and Wazuh (SIEM), centralizing alerts from 3 sources. Analyzed 17,529 alerts and cut noise by 85% with suppression rules. Suricata, Wazuh, nftables, Docker.
 - [ssh-traffic-analysis](https://github.com/Nait-Nait/ssh-traffic-analysis): comparison of SSH handshakes across OpenSSH versions. Docker, tcpdump.
 - [stealth-icmp-covert-channel](https://github.com/Nait-Nait/stealth-icmp-covert-channel): educational proof of concept of a covert channel over ICMP. Python, Scapy.
 
